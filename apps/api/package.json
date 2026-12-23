@@ -26,7 +26,7 @@
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
-    "prisma": "^6.19.3"
+    "prisma": "^8.0.1"
   },
   "devDependencies": {
     "ajv": "^8.20.0",
